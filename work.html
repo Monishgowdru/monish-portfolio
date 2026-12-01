@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Monish Gowdru</title>
+  <meta name="description" content="Selected work from Monish Gowdru, including VERIXA and this portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="./index.html" aria-label="Monish Gowdru Home">
+        <span class="wordmark__dot" aria-hidden="true"></span>
+        <span>Monish Gowdru</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./work.html" aria-current="page">Work</a></li>
+          <li><a class="nav-link" href="./verixa.html">VERIXA</a></li>
+          <li><a class="nav-link" href="./about.html">About</a></li>
+          <li><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <h1 id="work-heading">Selected work</h1>
+            <p>VERIXA documents refurbished laptop inspections. This portfolio shows how I present the work and build for the web.</p>
+          </div>
+        </div>
+                <article class="project-lead">
+                  <div>
+                    <div class="project-lead__header">
+                      <span class="project-code">Project 02 · VERIXA</span>
+                      <span class="badge">In development</span>
+                    </div>
+                    <h3>Inspection records buyers can actually read.</h3>
+                    <p>
+                      Buying a refurbished laptop usually comes down to trusting a verbal assurance. VERIXA gives sellers a clear three-step path to inspect a unit, record findings, and hand the buyer a readable report before the sale.
+                    </p>
+                    <div class="btn-group" style="margin-top: 1.5rem;">
+                      <a class="btn btn--primary" href="./verixa.html">Read VERIXA case study</a>
+                    </div>
+                  </div>
+
+                  <div class="project-visual" aria-label="VERIXA workflow summary visual">
+                    <div class="project-visual__screen">
+                      <div class="check-row">
+                        <div>
+                          <span class="check-row__title">Inspect &rarr; Record &rarr; Present</span>
+                          <span class="check-row__sub">Turn informal bench checks into a consistent buyer summary</span>
+                        </div>
+                        <span class="badge badge--neutral">Prototype</span>
+                      </div>
+                      <div class="project-visual__row">
+                        <div class="mini-stat">
+                          <span class="mini-stat__k">Step 01</span>
+                          <span class="mini-stat__v">Inspect laptop</span>
+                        </div>
+                        <div class="mini-stat">
+                          <span class="mini-stat__k">Step 02</span>
+                          <span class="mini-stat__v">Record findings</span>
+                        </div>
+                        <div class="mini-stat">
+                          <span class="mini-stat__k">Step 03</span>
+                          <span class="mini-stat__v">Buyer report</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="portfolio-card-layout">
+                  <div>
+                    <div class="project-lead__header">
+                      <span class="project-code">Project 01 · Personal Portfolio</span>
+                      <span class="badge badge--neutral">Static Site</span>
+                    </div>
+                    <h3>Monish Gowdru Portfolio</h3>
+                    <p>
+                      Designed and built with plain HTML, CSS, and JavaScript—no build pipeline, no unnecessary dependencies, and relative paths structured for GitHub Pages deployment.
+                    </p>
+                    <div class="btn-group" style="margin-top: 1.4rem;">
+                      <a class="btn btn--secondary" href="https://github.com/Monishgowdru/monish-portfolio" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
+                    </div>
+                  </div>
+
+                  <div class="spec-box" aria-label="Portfolio technical summary">
+                    <div class="spec-box__line">
+                      <span class="spec-box__key">Architecture</span>
+                      <span class="spec-box__val">Plain HTML / CSS / JS</span>
+                    </div>
+                    <div class="spec-box__line">
+                      <span class="spec-box__key">Hosting Target</span>
+                      <span class="spec-box__val">GitHub Pages (Subdirectory-safe)</span>
+                    </div>
+                    <div class="spec-box__line">
+                      <span class="spec-box__key">Accessibility</span>
+                      <span class="spec-box__val">Keyboard Focus &amp; Reduced Motion</span>
+                    </div>
+                    <div class="spec-box__line">
+                      <span class="spec-box__key">Repository</span>
+                      <span class="spec-box__val">Monishgowdru/monish-portfolio</span>
+                    </div>
+                  </div>
+                </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-meta">Monish Gowdru · Bengaluru, India</span>
+      <div class="footer-links">
+        <a href="./work.html">Work</a>
+        <a href="./verixa.html">VERIXA Case Study</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="https://github.com/Monishgowdru" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

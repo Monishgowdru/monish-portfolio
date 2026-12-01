@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERIXA Case Study — Monish Gowdru</title>
+  <meta name="description" content="Case study for Project 02 · VERIXA: helping refurbished laptop sellers document inspections and show buyers what was checked.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="./index.html" aria-label="Monish Gowdru Home">
+        <span class="wordmark__dot" aria-hidden="true"></span>
+        <span>Monish Gowdru</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./work.html">Work</a></li>
+          <li><a class="nav-link" href="./verixa.html" aria-current="page">VERIXA</a></li>
+          <li><a class="nav-link" href="./about.html">About</a></li>
+          <li><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- CASE STUDY INTRO & PROBLEM -->
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container container--narrow">
+        <div class="project-lead__header">
+          <span class="project-code">Project 02 · VERIXA</span>
+          <span class="badge">In development</span>
+        </div>
+        <h1 id="case-title">Showing buyers what was actually checked on a refurbished laptop.</h1>
+        <p class="lead">
+          When someone buys a refurbished laptop, their biggest hesitation is simple: they want to know what was actually checked before the device was put up for sale. Most sellers run basic tests on the bench, yet buyers only hear a quick reassurance over chat or at the counter.
+        </p>
+        <p>
+          VERIXA is built to bridge that gap by turning a seller’s inspection routine into a structured, readable report the buyer can review before committing.
+        </p>
+
+        <blockquote class="quote-callout">
+          Saying ‘battery is good’ is easy. Showing the reading is better.
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SIGNATURE SCROLL ANIMATION: 3-STEP WORKFLOW ASSEMBLING INTO REPORT -->
+    <section class="section section--bordered" aria-labelledby="workflow-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">How It Works</span>
+            <h2 id="workflow-heading">From bench check to buyer-ready report.</h2>
+            <p>
+              Scroll through the three workflow steps below to see how inspection findings assemble into the buyer-facing report format.
+            </p>
+          </div>
+        </div>
+
+        <div class="assembly-grid">
+          <!-- Left: 3 Workflow Steps -->
+          <div class="workflow-steps">
+            <article class="workflow-step is-active" data-step="1">
+              <span class="workflow-step__num">Step 01</span>
+              <h3><button class="workflow-step__control" type="button">Inspect the laptop</button></h3>
+              <p>
+                The seller works through the core hardware checks on the device—battery health, display condition, keyboard, ports, storage, and thermals—so nothing gets skipped on a busy day.
+              </p>
+              <p class="workflow-step__hint">Populates: Device scope &amp; inspection checklist header</p>
+            </article>
+
+            <article class="workflow-step" data-step="2">
+              <span class="workflow-step__num">Step 02</span>
+              <h3><button class="workflow-step__control" type="button">Record findings</button></h3>
+              <p>
+                Instead of vague pass/fail memory, findings and observed readings are logged cleanly alongside notes for any minor cosmetic wear or component observations.
+              </p>
+              <p class="workflow-step__hint">Populates: Component readings &amp; condition notes</p>
+            </article>
+
+            <article class="workflow-step" data-step="3">
+              <span class="workflow-step__num">Step 03</span>
+              <h3><button class="workflow-step__control" type="button">Present the report to the buyer</button></h3>
+              <p>
+                The recorded details compile into a clear buyer-facing report. Buyers see exactly what was tested, and sellers spend less time repeating the same explanations.
+              </p>
+              <p class="workflow-step__hint">Populates: Buyer summary &amp; inspection sign-off</p>
+            </article>
+          </div>
+
+          <!-- Right: Sticky Assembled Buyer Report -->
+          <div class="assembly-stage">
+            <div class="assembled-report" aria-label="Assembling VERIXA buyer report illustrative format">
+              <div class="assembled-report__top">
+                <div class="report-preview__brand">
+                  <span class="report-preview__brand-mark" aria-hidden="true"></span>
+                  <span>Buyer-Facing Report</span>
+                </div>
+                <span id="assembly-progress" class="assembly-progress" aria-live="polite">3 report modules</span>
+              </div>
+
+              <div class="report-modules">
+                <!-- Module 1 -->
+                <section class="report-module is-assembled" data-module="1" aria-label="Module 1: Device & inspection scope">
+                  <div class="report-module__head">
+                    <span class="report-module__title">01 · Inspection Scope</span>
+                    <span class="report-module__state">Assembled in report</span>
+                  </div>
+                  <div class="readings-grid">
+                    <div class="reading-pill">
+                      <span class="reading-pill__label">Device Category</span>
+                      <span class="reading-pill__val">Refurbished Laptop</span>
+                    </div>
+                    <div class="reading-pill">
+                      <span class="reading-pill__label">Inspection Flow</span>
+                      <span class="reading-pill__val">Standard Checklist</span>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Module 2 -->
+                <section class="report-module" data-module="2" aria-label="Module 2: Recorded findings">
+                  <div class="report-module__head">
+                    <span class="report-module__title">02 · Recorded Findings (Illustrative)</span>
+                    <span class="report-module__state">Report section</span>
+                  </div>
+                  <div class="readings-grid">
+                    <div class="reading-pill">
+                      <span class="reading-pill__label">Battery Reading</span>
+                      <span class="reading-pill__val">Logged measurement</span>
+                    </div>
+                    <div class="reading-pill">
+                      <span class="reading-pill__label">Display &amp; Hinge</span>
+                      <span class="reading-pill__val">Checked &amp; noted</span>
+                    </div>
+                    <div class="reading-pill">
+                      <span class="reading-pill__label">Ports &amp; Keyboard</span>
+                      <span class="reading-pill__val">I/O verified</span>
+                    </div>
+                    <div class="reading-pill">
+                      <span class="reading-pill__label">Storage &amp; Thermals</span>
+                      <span class="reading-pill__val">Bench observation</span>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Module 3 -->
+                <section class="report-module" data-module="3" aria-label="Module 3: Buyer presentation">
+                  <div class="report-module__head">
+                    <span class="report-module__title">03 · Buyer Presentation</span>
+                    <span class="report-module__state">Report section</span>
+                  </div>
+                  <p style="font-size: 0.9rem; margin-bottom: 0;">
+                    Clear, readable breakdown formatted for the buyer so inspection evidence speaks for itself before purchase.
+                  </p>
+                </section>
+              </div>
+
+              <div class="assembly-stage__actions">
+                <span class="mono" style="font-size: 0.72rem; color: var(--text-muted);">
+                  Illustrative report structure · In development
+                </span>
+                <button id="replay-assembly" class="replay-btn" type="button" hidden>Replay assembly</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVED SPACE FOR SAMPLE REPORT SCREENSHOT -->
+    <section class="section section--compact section--bordered" aria-labelledby="screenshot-heading">
+      <div class="container container--narrow">
+        <div class="screenshot-slot">
+          <div class="screenshot-slot__header">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 0.45rem;">Sample Report Visual</span>
+              <h2 id="screenshot-heading" style="margin-bottom: 0;">What a buyer report could look like</h2>
+            </div>
+            <span class="badge">Illustrative preview</span>
+          </div>
+
+          <p>
+            This illustrative preview shows how a buyer report organizes inspection findings and notes.
+          </p>
+
+          <!-- Replace this .screenshot-mockup block with an <img> once a real sample report screenshot is ready -->
+          <div class="screenshot-mockup" role="img" aria-label="Illustration of the VERIXA report layout">
+            <div class="report-preview__bar">
+              <span class="mono" style="font-size: 0.78rem; color: var(--brass-bright);">VERIXA · SAMPLE REPORT LAYOUT (ILLUSTRATIVE PREVIEW)</span>
+              <span class="badge badge--neutral">Sample layout</span>
+            </div>
+            <p style="font-size: 0.92rem; color: var(--text-ivory-soft);">
+              Header block: Device identification, inspection date, and seller reference.
+            </p>
+            <div class="screenshot-mockup__grid">
+              <div class="mini-stat">
+                <span class="mini-stat__k">Section A</span>
+                <span class="mini-stat__v">Power &amp; Battery Slot</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat__k">Section B</span>
+                <span class="mini-stat__v">Hardware &amp; Ports Slot</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat__k">Section C</span>
+                <span class="mini-stat__v">Notes &amp; Summary Slot</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFIRMED CONTRIBUTIONS -->
+    <section class="section section--compact section--bordered" aria-labelledby="contributions-heading">
+      <div class="container container--narrow">
+        <span class="eyebrow">Scope &amp; Role</span>
+        <h2 id="contributions-heading">Confirmed contributions</h2>
+        <p>
+          VERIXA is an active work-in-progress build. Here is what I am directly responsible for on the project so far:
+        </p>
+
+        <div class="snapshot-card" style="margin-top: 1.5rem;">
+          <ul class="snapshot-list" style="margin-top: 0;">
+            <li class="snapshot-item">
+              <span class="snapshot-item__label">Problem Framing</span>
+              <span class="snapshot-item__value">Defining the seller-to-buyer trust gap around refurbished laptop inspections and narrowing the product around clear documentation.</span>
+            </li>
+            <li class="snapshot-item">
+              <span class="snapshot-item__label">Workflow Design</span>
+              <span class="snapshot-item__value">Structuring the three-step flow—inspect the laptop, record findings, and present the report to the buyer.</span>
+            </li>
+            <li class="snapshot-item">
+              <span class="snapshot-item__label">Interface &amp; Prototype Development</span>
+              <span class="snapshot-item__value">Designing and building the buyer-facing report presentation and supporting prototype UI.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="btn-group" style="margin-top: 2rem;">
+          <a class="btn btn--primary" href="./contact.html">Discuss a workflow tool</a>
+          <a class="btn btn--secondary" href="./work.html">Back to Work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-meta">Monish Gowdru · Bengaluru, India</span>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./work.html">Work</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="https://github.com/Monishgowdru" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

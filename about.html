@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Monish Gowdru</title>
+  <meta name="description" content="About Monish Gowdru, a CSE IoT student and developer in Bengaluru.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="./index.html" aria-label="Monish Gowdru Home">
+        <span class="wordmark__dot" aria-hidden="true"></span>
+        <span>Monish Gowdru</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./work.html">Work</a></li>
+          <li><a class="nav-link" href="./verixa.html">VERIXA</a></li>
+          <li><a class="nav-link" href="./about.html" aria-current="page">About</a></li>
+          <li><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div>
+          <h1 id="about-heading">Learn by building. Build for real businesses.</h1>
+          <p class="lead">I’m Monish Gowdru, a Computer Science and Engineering (IoT) student in Bengaluru, India.</p>
+          <p>I’m interested in web development, AI automation, and how software connects to physical systems. With VERIXA, I’m exploring a simple question a refurbished laptop buyer should be able to ask: What did you actually check?</p>
+          <p>My goal is to work directly with freelance clients on dependable websites and turn recurring small-business problems into useful products.</p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="./work.html">See my work</a>
+            <a class="btn btn--secondary" href="./contact.html">Get in touch</a>
+          </div>
+        </div>
+        <aside class="snapshot-card" aria-labelledby="snapshot-heading">
+          <h2 id="snapshot-heading">What I’m working on</h2>
+          <ul class="snapshot-list">
+            <li class="snapshot-item"><span class="snapshot-item__label">Building</span><a class="text-link" href="./verixa.html">VERIXA · Project 02</a></li>
+            <li class="snapshot-item"><span class="snapshot-item__label">Learning</span><span class="snapshot-item__value">Python and APIs</span></li>
+            <li class="snapshot-item"><span class="snapshot-item__label">Exploring</span><span class="snapshot-item__value">Real estate tools</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-meta">Monish Gowdru · Bengaluru, India</span>
+      <div class="footer-links">
+        <a href="./work.html">Work</a>
+        <a href="./verixa.html">VERIXA Case Study</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="https://github.com/Monishgowdru" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
