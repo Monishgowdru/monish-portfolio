@@ -1,27 +1,27 @@
 /* ==========================================================================
    Monish Gowdru — Editorial Product Launch Theme
-   Palette: Near-black, Midnight Navy, Warm Ivory, Brushed Brass
+   Palette: Ink, Warm Charcoal, Ivory and Champagne
    ========================================================================== */
 
 :root {
-  --bg-void: #07090e;
-  --bg-navy: #0c1220;
-  --bg-surface: #111829;
-  --bg-surface-elevated: #161f33;
-  --bg-glass: rgba(12, 18, 32, 0.84);
+  --bg-void: #141210;
+  --bg-navy: #191613;
+  --bg-surface: #1c1916;
+  --bg-surface-elevated: #29231d;
+  --bg-glass: rgba(25, 22, 19, 0.84);
 
-  --text-ivory: #f4efe6;
-  --text-ivory-soft: #c7c0b4;
-  --text-muted: #969086;
+  --text-ivory: #f6ede0;
+  --text-ivory-soft: #c2b4a3;
+  --text-muted: #afa295;
 
-  --brass: #c9a55c;
-  --brass-bright: #dfc07c;
+  --brass: #d5b985;
+  --brass-bright: #ead2a4;
   --brass-dim: #96773d;
-  --brass-tint: rgba(201, 165, 92, 0.1);
-  --brass-border: rgba(201, 165, 92, 0.22);
-  --brass-border-strong: rgba(201, 165, 92, 0.52);
+  --brass-tint: rgba(213, 185, 133, 0.1);
+  --brass-border: rgba(213, 185, 133, 0.22);
+  --brass-border-strong: rgba(213, 185, 133, 0.52);
 
-  --ivory-border: rgba(244, 239, 230, 0.09);
+  --ivory-border: rgba(246, 237, 224, 0.09);
   --shadow-deep: 0 24px 60px rgba(0, 0, 0, 0.55);
   --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.4);
 
@@ -62,8 +62,8 @@ body {
   color: var(--text-ivory);
   background-color: var(--bg-void);
   background-image:
-    radial-gradient(ellipse 85% 45% at 75% -5%, rgba(22, 35, 68, 0.65), transparent 65%),
-    radial-gradient(ellipse 60% 40% at 10% 35%, rgba(201, 165, 92, 0.04), transparent 60%);
+    radial-gradient(ellipse 85% 45% at 75% -5%, rgba(54, 40, 27, 0.65), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 10% 35%, rgba(213, 185, 133, 0.04), transparent 60%);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -206,7 +206,7 @@ p:last-child {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(7, 9, 14, 0.85);
+  background-color: rgba(20, 18, 16, 0.85);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--ivory-border);
@@ -237,7 +237,7 @@ p:last-child {
   height: 8px;
   border-radius: 50%;
   background-color: var(--brass);
-  box-shadow: 0 0 0 3px rgba(201, 165, 92, 0.18);
+  box-shadow: 0 0 0 3px rgba(213, 185, 133, 0.18);
 }
 
 .nav-toggle {
@@ -314,7 +314,7 @@ p:last-child {
 
 .nav-link:hover {
   color: var(--text-ivory);
-  background-color: rgba(244, 239, 230, 0.04);
+  background-color: rgba(246, 237, 224, 0.04);
 }
 
 .nav-link[aria-current="page"] {
@@ -371,11 +371,11 @@ p:last-child {
   background-color: var(--brass-bright);
   border-color: var(--brass-bright);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(201, 165, 92, 0.24);
+  box-shadow: 0 8px 24px rgba(213, 185, 133, 0.24);
 }
 
 .btn--secondary {
-  background-color: rgba(17, 24, 41, 0.7);
+  background-color: rgba(28, 25, 22, 0.7);
   color: var(--text-ivory);
   border-color: var(--brass-border);
 }
@@ -422,7 +422,7 @@ p:last-child {
 
 .badge--neutral {
   border-color: var(--ivory-border);
-  background-color: rgba(244, 239, 230, 0.05);
+  background-color: rgba(246, 237, 224, 0.05);
   color: var(--text-ivory-soft);
 }
 
@@ -490,7 +490,7 @@ p:last-child {
   background: linear-gradient(160deg, var(--bg-surface-elevated) 0%, var(--bg-navy) 100%);
   border: 1px solid var(--brass-border);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(244, 239, 230, 0.08);
+  box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(246, 237, 224, 0.08);
   transform-origin: center center;
   transition: transform 0.9s var(--ease-out), border-color 0.25s ease, box-shadow 0.3s ease;
 }
@@ -541,7 +541,7 @@ p:last-child {
 
 .meta-tile {
   padding: 0.7rem 0.85rem;
-  background: rgba(7, 9, 14, 0.48);
+  background: rgba(20, 18, 16, 0.48);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-sm);
 }
@@ -574,7 +574,7 @@ p:last-child {
   justify-content: space-between;
   gap: 0.9rem;
   padding: 0.72rem 0.9rem;
-  background: rgba(244, 239, 230, 0.025);
+  background: rgba(246, 237, 224, 0.025);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-sm);
 }
@@ -664,7 +664,7 @@ p:last-child {
 
 .project-visual {
   padding: 1.4rem;
-  background: rgba(7, 9, 14, 0.58);
+  background: rgba(20, 18, 16, 0.58);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-md);
 }
@@ -780,7 +780,7 @@ p:last-child {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.45rem 0;
-  border-bottom: 1px dashed rgba(244, 239, 230, 0.08);
+  border-bottom: 1px dashed rgba(246, 237, 224, 0.08);
 }
 
 .spec-box__line:last-child {
@@ -904,7 +904,7 @@ p:last-child {
 
 .report-module {
   padding: 1.1rem 1.2rem;
-  background: rgba(12, 18, 32, 0.72);
+  background: rgba(25, 22, 19, 0.72);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-md);
   transition:
@@ -924,7 +924,7 @@ p:last-child {
   opacity: 1;
   transform: translateY(0) scale(1);
   border-color: var(--brass-border);
-  background: rgba(17, 24, 41, 0.95);
+  background: rgba(28, 25, 22, 0.95);
 }
 
 .report-module__head {
@@ -961,7 +961,7 @@ p:last-child {
 
 .reading-pill {
   padding: 0.55rem 0.7rem;
-  background: rgba(7, 9, 14, 0.55);
+  background: rgba(20, 18, 16, 0.55);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-sm);
 }
@@ -1097,7 +1097,7 @@ p:last-child {
   padding: 0.34rem 0.75rem;
   font-size: 0.84rem;
   color: var(--text-ivory-soft);
-  background: rgba(244, 239, 230, 0.04);
+  background: rgba(246, 237, 224, 0.04);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-sm);
 }
@@ -1144,7 +1144,7 @@ p:last-child {
 .email-pending {
   margin-top: 1rem;
   padding: 0.8rem 1rem;
-  background: rgba(7, 9, 14, 0.45);
+  background: rgba(20, 18, 16, 0.45);
   border: 1px solid var(--ivory-border);
   border-radius: var(--radius-sm);
   font-family: var(--font-mono);
@@ -1160,7 +1160,7 @@ p:last-child {
   margin-top: auto;
   padding: 2.5rem 0;
   border-top: 1px solid var(--ivory-border);
-  background: rgba(7, 9, 14, 0.7);
+  background: rgba(20, 18, 16, 0.7);
 }
 
 .footer-inner {
@@ -1330,12 +1330,12 @@ p:last-child {
 
 body {
   background-image:
-    radial-gradient(ellipse at 80% 8%, rgba(29, 49, 84, 0.42), transparent 48%),
-    radial-gradient(ellipse at 12% 38%, rgba(201, 165, 92, 0.06), transparent 44%);
+    radial-gradient(ellipse at 80% 8%, rgba(57, 42, 28, 0.42), transparent 48%),
+    radial-gradient(ellipse at 12% 38%, rgba(213, 185, 133, 0.06), transparent 44%);
 }
 
 .site-header {
-  background-color: rgba(7, 9, 14, 0.93);
+  background-color: rgba(20, 18, 16, 0.93);
   border-bottom-color: var(--brass-border);
 }
 
@@ -1412,3 +1412,18 @@ body {
     padding: 1.25rem;
   }
 }
+
+/* VERIXA product surfaces */
+.assembled-report,
+.screenshot-mockup {
+  background: linear-gradient(155deg, #172b4b, #111f33 80%);
+  border-color: rgba(158, 192, 255, 0.42);
+}
+
+.assembled-report .assembly-progress,
+.assembled-report .report-module__title {
+  color: #9ec0ff;
+}
+
+
+
