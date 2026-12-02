@@ -1325,3 +1325,90 @@ p:last-child {
     flex-wrap: wrap;
   }
 }
+
+/* Premium portfolio finish */
+
+body {
+  background-image:
+    radial-gradient(ellipse at 80% 8%, rgba(29, 49, 84, 0.42), transparent 48%),
+    radial-gradient(ellipse at 12% 38%, rgba(201, 165, 92, 0.06), transparent 44%);
+}
+
+.site-header {
+  background-color: rgba(7, 9, 14, 0.93);
+  border-bottom-color: var(--brass-border);
+}
+
+.wordmark {
+  gap: 0.8rem;
+  font-size: 1.4rem;
+}
+
+.wordmark__dot {
+  background-color: var(--brass-bright);
+  box-shadow: 0 0 0 4px var(--brass-tint);
+}
+
+.hero__title {
+  font-size: clamp(2.65rem, 5.1vw, 4.45rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.hero__intro {
+  max-width: 52ch;
+  line-height: 1.8;
+}
+
+.report-preview,
+.assembled-report {
+  background:
+    radial-gradient(ellipse at 15% 0%, var(--brass-tint), transparent 56%),
+    linear-gradient(155deg, var(--bg-surface-elevated), var(--bg-void));
+  border-color: var(--brass-border-strong);
+  box-shadow:
+    0 28px 64px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 var(--ivory-border);
+}
+
+.report-preview__bar,
+.assembled-report__top {
+  border-bottom-color: var(--brass-border);
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--brass-bright), var(--brass));
+  color: var(--bg-void);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.btn--primary:hover {
+  background: var(--brass-bright);
+}
+
+.project-lead,
+.portfolio-card-layout,
+.contact-panel,
+.snapshot-card {
+  background: linear-gradient(150deg, var(--bg-surface), var(--bg-navy));
+  box-shadow: var(--shadow-card);
+}
+
+.contact-panel--collab {
+  background:
+    radial-gradient(ellipse at 100% 0%, var(--brass-tint), transparent 62%),
+    linear-gradient(155deg, var(--bg-surface-elevated), var(--bg-navy));
+}
+
+@media (max-width: 720px) {
+  .hero__title {
+    font-size: clamp(2.25rem, 9vw, 3.35rem);
+    letter-spacing: -0.025em;
+  }
+
+  .report-preview,
+  .assembled-report {
+    padding: 1.25rem;
+  }
+}
