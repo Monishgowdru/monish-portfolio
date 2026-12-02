@@ -68,7 +68,9 @@
       });
 
       if (progress) {
-        const status = assembledCount === modules.length ? ' · Buyer report complete' : ' modules assembled';
+        const status = assembledCount === modules.length
+          ? ' · Buyer report complete'
+          : ' modules assembled';
         const message = `${assembledCount} / ${modules.length}${status}`;
         if (progress.textContent !== message) progress.textContent = message;
       }
@@ -130,6 +132,33 @@
 
     configureAssembly();
     reducedMotion.addEventListener('change', configureAssembly);
+  }
+
+  const tiltCard = document.querySelector('.report-preview[data-tilt]');
+  const tiltArea = tiltCard?.closest('.report-preview-wrap');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+  if (tiltCard && tiltArea && finePointer.matches) {
+    function resetTilt() {
+      tiltCard.style.removeProperty('transition');
+      tiltCard.style.removeProperty('transform');
+    }
+
+    tiltArea.addEventListener('pointermove', (event) => {
+      if (reducedMotion.matches || event.pointerType !== 'mouse') return;
+
+      const rect = tiltArea.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+
+      tiltCard.style.transition = 'transform 140ms ease-out';
+      tiltCard.style.transform = `rotateX(${-y * 4}deg) rotateY(${x * 4}deg)`;
+    });
+
+    tiltArea.addEventListener('pointerleave', resetTilt);
+    reducedMotion.addEventListener('change', resetTilt);
   }
 
   document.documentElement.classList.add('js-ready');
